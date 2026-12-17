@@ -2,6 +2,8 @@
 
 TikTok-only parser API, intended to be a separate deployment from the existing `bili-parse` production project.
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fa282504671-afk%2Ftiktok-original-api&project-name=tiktok-original-api)
+
 ## What it does
 
 - Calls TikVid and decodes the `Download MP4 HD` link into the underlying `*_original.mp4` URL.
