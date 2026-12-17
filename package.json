@@ -1,0 +1,9 @@
+{
+  "name": "tiktok-original-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TikTok-only API: TikVid original high-quality URL, official App Feed metadata fallback, real MP4 resolution reporting, author home, image/live sets and music fields.",
+  "engines": {
+    "node": ">=18"
+  }
+}
